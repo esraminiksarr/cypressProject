@@ -1,0 +1,7 @@
+{
+  "name": "cypressprojem",
+  "description": "UI and API test automation with Cypress",
+  "dependencies": {
+    "cypress": "^15.7.0"
+  }
+}

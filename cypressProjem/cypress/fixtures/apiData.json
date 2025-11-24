@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://petstore.swagger.io/v2",
+  "usernamePrefix": "testuser",
+  "firstname": "Esra",
+  "lastname": "Miniksar",
+  "email": "esra@example.com",
+  "password": "Test1234",
+  "phone": "5554443322",
+  "maxResponseTime": 2000
+}
